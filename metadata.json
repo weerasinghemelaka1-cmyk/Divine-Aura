@@ -1,0 +1,7 @@
+{
+  "name": "Divine Aura Tarot copy 4",
+  "description": "A premium, mystical tarot reading service featuring celestial aesthetics, high-end animations, and professional PDF interpretations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
